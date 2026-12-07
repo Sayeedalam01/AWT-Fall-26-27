@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.navbar {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #000;
+}
+
+.navbar a {
+  margin-right: 15px;
+  color: blue;
+}
+
+.container {
+  max-width: 700px;
+}
+
+.course-card {
+  border: 1px solid #000;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.course-info h3 {
+  margin: 0 0 5px 0;
+}
+
+.course-info p {
+  margin: 3px 0;
+}
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #000;
+}
+
+.message.success { color: green; }
+.message.error { color: red; }
+
+button {
+  padding: 3px 10px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.text-red { color: red; }
+.text-green { color: green; }
+
+.registered-panel {
+  margin-top: 20px;
+  border-top: 1px solid #000;
+  padding-top: 10px;
+}
+
+.registered-list {
+  padding: 0;
+}
+
+.registered-list li {
+  border: 1px solid #000;
+  padding: 8px;
+  margin-bottom: 8px;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.total-credits {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 5px 12px;
+  border: 1px solid #000;
+  text-decoration: none;
+  color: blue;
+}
+
+.back-link {
+  margin-top: 20px;
+}
+
+.back-link a {
+  color: blue;
+}
